@@ -2,7 +2,7 @@
 
 > **관계형 데이터베이스(RDBMS)를 활용한 대학 학사 행정 데이터 모델링 및 SQL 구현 프로젝트**
 
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Generic Badge](https://img.shields.io/badge/Project-Database-green.svg)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![Generic Badge](https://img.shields.io/badge/Project-Database-green.svg)
 
 ## 📖 1. 프로젝트 개요
 본 프로젝트는 대학 내에서 발생하는 다양한 학사 행정 정보(학생, 교수, 강좌, 수강신청 등)를 효율적으로 관리하기 위해 구축된 **관계형 데이터베이스 시스템**입니다. 
@@ -98,7 +98,7 @@
 ## 👤 작성자 (Author)
 * **Name:** [김정현]
 * **Student ID:** [202541260]
-* **Department:** [컴퓨터소프트웨어과]
+* **Department:** [동의과학대학교 컴퓨터소프트웨어과]
 
 ---
 Copyright © 2025. All Rights Reserved.
